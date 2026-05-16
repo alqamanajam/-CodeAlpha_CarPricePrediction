@@ -14,10 +14,10 @@ A machine learning regression project that predicts the selling price of used ca
 **CodeAlpha_CarPricePrediction/**
 - **car_price_prediction.py**               `Main analysis script`
 - **car_data.csv**                          `Input dataset`
-- **01_car_exploration.png**                `EDA visualizations`
-- **02_car_correlation.png**                `Correlation heatmap`
-- **03_car_predictions_comparison.png**     `odel predictions`
- - **04_car_feature_importance.png**       `Feature importance`
+- **car_exploration.png**                `EDA visualizations`
+- **car_correlation.png**                `Correlation heatmap`
+- **car_predictions_comparison.png**     `odel predictions`
+ - **car_feature_importance.png**       `Feature importance`
  - ## Features
 - **Exploratory Data Analysis:**
   - Price distribution
